@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Moderno — Conectando Ideas</title>
+    <meta name="description" content="Soluciones digitales modernas para impulsar tu negocio al siguiente nivel.">
+    
+    <!-- Estilos -->
+    <link rel="stylesheet" href="./css/index.css">
+    
+    <!-- Fuentes modernas -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    
+    <!-- JS -->
+    <script type="module" src="./js/index.js"></script>
+</head>
+<body>
+
+    <!-- ==================== NAVBAR ==================== -->
+    <header class="navbar" id="navbar">
+        <div class="container navbar__container">
+            <a href="#" class="navbar__logo" data-i18n="brandName">Nexus</a>
+            
+            <nav class="navbar__menu" id="navbarMenu">
+                <a href="#hero" class="navbar__link active">Inicio</a>
+                <a href="#features" class="navbar__link">Servicios</a>
+                <a href="#about" class="navbar__link">Nosotros</a>
+                <a href="#testimonials" class="navbar__link">Testimonios</a>
+                <a href="auth.html" class="btn btn--primary navbar__cta">Acceder</a>
+            </nav>
+            
+            <button class="navbar__toggle" id="navbarToggle" aria-label="Abrir menu">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- ==================== HERO ==================== -->
+    <section class="hero" id="hero">
+        <div class="container hero__container">
+            <div class="hero__content">
+                <span class="hero__badge">
+                    <i data-lucide="sparkles" class="hero__badge-icon"></i>
+                    <span id="heroBadgeText">Nueva plataforma 2026</span>
+                </span>
+                <h1 class="hero__title" id="heroTitle">Transforma tu vision en <span class="text-gradient">realidad digital</span></h1>
+                <p class="hero__subtitle" id="heroSubtitle">
+                    Diseñamos experiencias web modernas, rapidas y escalables. 
+                    Conectamos tu marca con el mundo a traves de tecnologia de vanguardia.
+                </p>
+                <div class="hero__actions">
+                    <a href="auth.html" class="btn btn--primary btn--lg">Solicitar demo</a>
+                    <a href="#features" class="btn btn--ghost btn--lg">
+                        <i data-lucide="play-circle"></i>
+                        Conocer mas
+                    </a>
+                </div>
+                <div class="hero__stats">
+                    <div class="stat-item">
+                        <span class="stat-item__number" data-target="500">0</span><span class="stat-item__suffix">+</span>
+                        <span class="stat-item__label">Clientes felices</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-item__number" data-target="98">0</span><span class="stat-item__suffix">%</span>
+                        <span class="stat-item__label">Satisfaccion</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-item__number" data-target="24">0</span><span class="stat-item__suffix">/7</span>
+                        <span class="stat-item__label">Soporte activo</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero__visual">
+                <div class="glass-card hero__card">
+                    <div class="hero__card-header">
+                        <div class="hero__card-dots">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <span class="hero__card-tag">Dashboard</span>
+                    </div>
+                    <div class="hero__card-body">
+                        <div class="hero__chart">
+                            <div class="hero__chart-bar" style="--h: 40%"></div>
+                            <div class="hero__chart-bar" style="--h: 70%"></div>
+                            <div class="hero__chart-bar" style="--h: 55%"></div>
+                            <div class="hero__chart-bar" style="--h: 85%"></div>
+                            <div class="hero__chart-bar" style="--h: 60%"></div>
+                            <div class="hero__chart-bar" style="--h: 90%"></div>
+                            <div class="hero__chart-bar" style="--h: 75%"></div>
+                        </div>
+                        <div class="hero__metrics">
+                            <div class="hero__metric">
+                                <span class="hero__metric-label">Conversion</span>
+                                <span class="hero__metric-value text-gradient">+24.5%</span>
+                            </div>
+                            <div class="hero__metric">
+                                <span class="hero__metric-label">Trafico</span>
+                                <span class="hero__metric-value text-gradient">12.8k</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Elementos flotantes decorativos -->
+                <div class="glass-card hero__float-card hero__float-card--1">
+                    <i data-lucide="check-circle" class="text-gradient"></i>
+                    <span>Despliegue exitoso</span>
+                </div>
+                <div class="glass-card hero__float-card hero__float-card--2">
+                    <i data-lucide="zap" class="text-gradient"></i>
+                    <span>Optimizacion completa</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero__shape"></div>
+    </section>
+
+    <!-- ==================== FEATURES ==================== -->
+    <section class="features section" id="features">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__eyebrow">Servicios</span>
+                <h2 class="section__title">Todo lo que necesitas para <span class="text-gradient">crecer</span></h2>
+                <p class="section__subtitle">
+                    Herramientas potentes disenadas para potenciar tu presencia digital sin complicaciones.
+                </p>
+            </div>
+            
+            <div class="features__grid" id="featuresGrid">
+                <!-- Renderizado dinamico desde JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ABOUT / WHY US ==================== -->
+    <section class="about section" id="about">
+        <div class="container about__container">
+            <div class="about__visual">
+                <div class="about__image-wrapper">
+                    <div class="about__image-placeholder">
+                        <i data-lucide="layers"></i>
+                    </div>
+                    <div class="glass-card about__info-card">
+                        <div class="about__info-icon">
+                            <i data-lucide="shield-check"></i>
+                        </div>
+                        <div>
+                            <strong>Seguridad garantizada</strong>
+                            <p>Certificados SSL y proteccion activa</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="about__content">
+                <span class="section__eyebrow">Por que elegirnos</span>
+                <h2 class="section__title">Tecnologia de punta con un <span class="text-gradient">enfoque humano</span></h2>
+                <p class="about__text">
+                    No solo construimos paginas web: creamos experiencias que conectan. Nuestro equipo combina 
+                    creatividad, datos y las mejores practicas de la industria para entregar resultados medibles.
+                </p>
+                <ul class="about__list">
+                    <li>
+                        <i data-lucide="check"></i>
+                        <span>Arquitectura escalable desde el dia uno</span>
+                    </li>
+                    <li>
+                        <i data-lucide="check"></i>
+                        <span>Diseno responsive y accesible (WCAG)</span>
+                    </li>
+                    <li>
+                        <i data-lucide="check"></i>
+                        <span>Integracion con bases de datos en tiempo real</span>
+                    </li>
+                    <li>
+                        <i data-lucide="check"></i>
+                        <span>Despliegue continuo y monitoreo activo</span>
+                    </li>
+                </ul>
+                <a href="auth.html" class="btn btn--primary">Trabajemos juntos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== TESTIMONIALS ==================== -->
+    <section class="testimonials section section--alt" id="testimonials">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__eyebrow">Testimonios</span>
+                <h2 class="section__title">Lo que dicen <span class="text-gradient">nuestros clientes</span></h2>
+            </div>
+            
+            <div class="testimonials__grid" id="testimonialsGrid">
+                <!-- Renderizado dinamico desde JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CTA ==================== -->
+    <section class="cta section">
+        <div class="container">
+            <div class="glass-card cta__card">
+                <h2 class="cta__title">¿Listo para llevar tu proyecto al siguiente nivel?</h2>
+                <p class="cta__text">
+                    Unete a cientos de empresas que ya confian en nosotros. 
+                    El primer paso hacia tu transformacion digital comienza aqui.
+                </p>
+                <a href="auth.html" class="btn btn--white btn--lg">Comenzar proyecto</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== NEWSLETTER ==================== -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter__inner">
+                <div class="newsletter__content">
+                    <h3 class="newsletter__title">Suscribete a nuestro newsletter</h3>
+                    <p class="newsletter__text">Recibe las ultimas tendencias, recursos y ofertas exclusivas directo a tu bandeja.</p>
+                </div>
+                <form class="newsletter__form" id="newsletterForm">
+                    <input type="email" class="form__input newsletter__input" placeholder="tu@email.com" required>
+                    <button type="submit" class="btn btn--primary">Suscribirme</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="#" class="footer__logo">Nexus</a>
+                    <p class="footer__desc">
+                        Construyendo el futuro digital, un proyecto a la vez. 
+                        Innovacion, diseno y tecnologia al alcance de tu mano.
+                    </p>
+                    <div class="footer__social">
+                        <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                        <a href="#" aria-label="GitHub"><i data-lucide="github"></i></a>
+                        <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer__col">
+                    <h4 class="footer__title">Producto</h4>
+                    <ul class="footer__links">
+                        <li><a href="#features">Servicios</a></li>
+                        <li><a href="#">Precios</a></li>
+                        <li><a href="#">Integraciones</a></li>
+                        <li><a href="#">Actualizaciones</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__col">
+                    <h4 class="footer__title">Compania</h4>
+                    <ul class="footer__links">
+                        <li><a href="#about">Nosotros</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Carreras</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__col">
+                    <h4 class="footer__title">Legal</h4>
+                    <ul class="footer__links">
+                        <li><a href="#">Privacidad</a></li>
+                        <li><a href="#">Terminos</a></li>
+                        <li><a href="#">Cookies</a></li>
+                        <li><a href="#">Licencias</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p> Nexus. Todos los derechos reservados.</p>
+                <p>Hecho con <i data-lucide="heart" class="footer__heart"></i> para el mundo digital.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== LOGIN MODAL ==================== -->
+    <div class="modal" id="loginModal" aria-hidden="true">
+        <div class="modal__overlay" data-close-modal></div>
+        <div class="modal__content glass-card">
+            <button class="modal__close" data-close-modal aria-label="Cerrar">
+                <i data-lucide="x"></i>
+            </button>
+            <div class="modal__header">
+                <h3 class="modal__title">Bienvenido de vuelta</h3>
+                <p class="modal__subtitle">Inicia sesion para acceder a tu cuenta</p>
+            </div>
+            <form class="auth__form" id="modalLoginForm" novalidate>
+                <div class="form__group">
+                    <label for="modalEmail" class="form__label">Correo electronico</label>
+                    <input type="email" id="modalEmail" class="form__input" placeholder="tu@email.com" required>
+                </div>
+                <div class="form__group">
+                    <label for="modalPassword" class="form__label">Contrasena</label>
+                    <div class="form__input-wrapper">
+                        <input type="password" id="modalPassword" class="form__input" placeholder="••••••••" required minlength="6">
+                        <button type="button" class="auth__toggle-pass" data-target="modalPassword" aria-label="Mostrar contrasena"></button>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn--primary btn--block">Iniciar sesion</button>
+            </form>
+            <div class="modal__footer">
+                <p>¿No tienes cuenta? <a href="auth.html?tab=register">Registrate aqui</a></p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

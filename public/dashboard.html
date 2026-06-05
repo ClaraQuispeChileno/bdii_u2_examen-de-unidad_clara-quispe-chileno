@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Dashboard — Nexus</title>
+    <link rel="stylesheet" href="./css/index.css">
+    <link rel="stylesheet" href="./css/dashboard.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script type="module" src="./js/dashboard.js"></script>
+</head>
+<body>
+
+    <!-- ==================== SIDEBAR ==================== -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar__header">
+            <a href="index.html" class="sidebar__logo">Nexus</a>
+            <button class="sidebar__toggle" id="sidebarClose" aria-label="Cerrar sidebar">
+                <i data-lucide="x"></i>
+            </button>
+        </div>
+
+        <nav class="sidebar__nav">
+            <a href="#" class="sidebar__link is-active" data-section="overview">
+                <i data-lucide="layout-dashboard"></i>
+                <span>Resumen</span>
+            </a>
+            <a href="#" class="sidebar__link" data-section="profile">
+                <i data-lucide="user"></i>
+                <span>Mi Perfil</span>
+            </a>
+            <a href="#" class="sidebar__link" data-section="settings">
+                <i data-lucide="settings"></i>
+                <span>Configuracion</span>
+            </a>
+        </nav>
+
+        <div class="sidebar__footer">
+            <a href="index.html" class="sidebar__link">
+                <i data-lucide="external-link"></i>
+                <span>Ir al sitio</span>
+            </a>
+            <button class="sidebar__link sidebar__logout" id="sidebarLogout">
+                <i data-lucide="log-out"></i>
+                <span>Cerrar sesion</span>
+            </button>
+        </div>
+    </aside>
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+    <main class="dashboard">
+
+        <!-- Top Bar -->
+        <header class="topbar">
+            <div class="topbar__left">
+                <button class="topbar__menu-btn" id="sidebarOpen" aria-label="Abrir menu">
+                    <i data-lucide="menu"></i>
+                </button>
+                <h1 class="topbar__title" id="pageTitle">Resumen</h1>
+            </div>
+            <div class="topbar__right">
+                <div class="topbar__user" id="topbarUser">
+                    <span class="topbar__user-name" id="topbarUserName">Cargando...</span>
+                    <div class="topbar__avatar" id="topbarAvatar">?</div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Content Sections -->
+        <div class="dashboard__content">
+
+            <!-- ========== OVERVIEW ========== -->
+            <section class="dash-section is-visible" id="sectionOverview">
+                <div class="dash-section__header">
+                    <h2 class="dash-section__title">Bienvenido, <span id="welcomeName">usuario</span></h2>
+                    <p class="dash-section__subtitle">Aqui tienes un resumen de tu cuenta.</p>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-card__icon stat-card__icon--blue">
+                            <i data-lucide="user"></i>
+                        </div>
+                        <div class="stat-card__info">
+                            <span class="stat-card__label">Estado de cuenta</span>
+                            <span class="stat-card__value" id="statAccountStatus">Activa</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-card__icon stat-card__icon--green">
+                            <i data-lucide="shield-check"></i>
+                        </div>
+                        <div class="stat-card__info">
+                            <span class="stat-card__label">Rol</span>
+                            <span class="stat-card__value" id="statRole">usuario</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-card__icon stat-card__icon--purple">
+                            <i data-lucide="calendar"></i>
+                        </div>
+                        <div class="stat-card__info">
+                            <span class="stat-card__label">Miembro desde</span>
+                            <span class="stat-card__value" id="statSince">--</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-card__icon stat-card__icon--orange">
+                            <i data-lucide="mail"></i>
+                        </div>
+                        <div class="stat-card__info">
+                            <span class="stat-card__label">Email verificado</span>
+                            <span class="stat-card__value" id="statVerified">--</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dash-grid">
+                    <div class="dash-card">
+                        <div class="dash-card__header">
+                            <h3 class="dash-card__title">
+                                <i data-lucide="info"></i>
+                                Informacion de la cuenta
+                            </h3>
+                        </div>
+                        <div class="dash-card__body">
+                            <div class="info-row">
+                                <span class="info-row__label">ID de usuario</span>
+                                <span class="info-row__value info-row__value--mono" id="infoUserId">--</span>
+                            </div>
+                            <div class="info-row">
+                                <span class="info-row__label">Correo electronico</span>
+                                <span class="info-row__value" id="infoEmail">--</span>
+                            </div>
+                            <div class="info-row">
+                                <span class="info-row__label">Nombre completo</span>
+                                <span class="info-row__value" id="infoFullName">--</span>
+                            </div>
+                            <div class="info-row">
+                                <span class="info-row__label">Rol</span>
+                                <span class="info-row__value" id="infoRole">--</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dash-card">
+                        <div class="dash-card__header">
+                            <h3 class="dash-card__title">
+                                <i data-lucide="activity"></i>
+                                Actividad reciente
+                            </h3>
+                        </div>
+                        <div class="dash-card__body">
+                            <div class="activity-list">
+                                <div class="activity-item">
+                                    <div class="activity-item__dot activity-item__dot--green"></div>
+                                    <div class="activity-item__info">
+                                        <span class="activity-item__text">Sesion iniciada correctamente</span>
+                                        <span class="activity-item__time">Ahora</span>
+                                    </div>
+                                </div>
+                                <div class="activity-item">
+                                    <div class="activity-item__dot activity-item__dot--blue"></div>
+                                    <div class="activity-item__info">
+                                        <span class="activity-item__text">Cuenta creada exitosamente</span>
+                                        <span class="activity-item__time" id="activityRegistered">--</span>
+                                    </div>
+                                </div>
+                                <div class="activity-item">
+                                    <div class="activity-item__dot activity-item__dot--purple"></div>
+                                    <div class="activity-item__info">
+                                        <span class="activity-item__text">Perfil configurado</span>
+                                        <span class="activity-item__time">Reciente</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ========== PROFILE ========== -->
+            <section class="dash-section" id="sectionProfile">
+                <div class="dash-section__header">
+                    <h2 class="dash-section__title">Mi Perfil</h2>
+                    <p class="dash-section__subtitle">Administra tu informacion personal.</p>
+                </div>
+
+                <div class="dash-card dash-card--full">
+                    <div class="dash-card__header">
+                        <h3 class="dash-card__title">
+                            <i data-lucide="user-circle"></i>
+                            Datos personales
+                        </h3>
+                    </div>
+                    <div class="dash-card__body">
+                        <form id="profileForm" class="profile-form" novalidate>
+                            <div class="form-row">
+                                <div class="form__group">
+                                    <label for="profileName" class="form__label">Nombre completo</label>
+                                    <input type="text" id="profileName" class="form__input" placeholder="Tu nombre">
+                                </div>
+                                <div class="form__group">
+                                    <label for="profileEmail" class="form__label">Correo electronico</label>
+                                    <input type="email" id="profileEmail" class="form__input" placeholder="tu@email.com" disabled>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form__group">
+                                    <label class="form__label">Rol</label>
+                                    <input type="text" class="form__input" id="profileRoleDisplay" disabled>
+                                </div>
+                                <div class="form__group">
+                                    <label class="form__label">Miembro desde</label>
+                                    <input type="text" class="form__input" id="profileDateDisplay" disabled>
+                                </div>
+                            </div>
+                            <div class="form__group">
+                                <label for="profileAvatarUrl" class="form__label">URL de avatar (opcional)</label>
+                                <input type="url" id="profileAvatarUrl" class="form__input" placeholder="https://ejemplo.com/avatar.jpg">
+                            </div>
+                            <button type="submit" class="btn btn--primary" id="profileSaveBtn">
+                                <i data-lucide="save" class="btn__icon"></i>
+                                <span id="profileSaveText">Guardar cambios</span>
+                            </button>
+                            <div class="form__success" id="profileSuccess">
+                                <i data-lucide="check-circle"></i>
+                                <span>Perfil actualizado correctamente.</span>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ========== SETTINGS ========== -->
+            <section class="dash-section" id="sectionSettings">
+                <div class="dash-section__header">
+                    <h2 class="dash-section__title">Configuracion</h2>
+                    <p class="dash-section__subtitle">Preferencias de tu cuenta.</p>
+                </div>
+
+                <div class="dash-grid">
+                    <div class="dash-card">
+                        <div class="dash-card__header">
+                            <h3 class="dash-card__title">
+                                <i data-lucide="key"></i>
+                                Cambiar contrasena
+                            </h3>
+                        </div>
+                        <div class="dash-card__body">
+                            <form id="passwordForm" novalidate>
+                                <div class="form__group">
+                                    <label for="newPassword" class="form__label">Nueva contrasena</label>
+                                    <input type="password" id="newPassword" class="form__input" placeholder="Minimo 6 caracteres" required minlength="6">
+                                </div>
+                                <div class="form__group">
+                                    <label for="confirmPassword" class="form__label">Confirmar contrasena</label>
+                                    <input type="password" id="confirmPassword" class="form__input" placeholder="Repite la contrasena" required>
+                                </div>
+                                <button type="submit" class="btn btn--primary" id="passwordBtn">
+                                    <i data-lucide="refresh-cw" class="btn__icon"></i>
+                                    <span id="passwordText">Actualizar contrasena</span>
+                                </button>
+                                <div class="form__success" id="passwordSuccess">
+                                    <i data-lucide="check-circle"></i>
+                                    <span>Contrasena actualizada correctamente.</span>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+
+                    <div class="dash-card dash-card--danger">
+                        <div class="dash-card__header">
+                            <h3 class="dash-card__title">
+                                <i data-lucide="alert-triangle"></i>
+                                Zona de peligro
+                            </h3>
+                        </div>
+                        <div class="dash-card__body">
+                            <p class="dash-card__text">
+                                Si eliminas tu cuenta, se borrarán todos tus datos permanentemente. Esta accion no se puede deshacer.
+                            </p>
+                            <button class="btn btn--danger" id="deleteAccountBtn">
+                                <i data-lucide="trash-2" class="btn__icon"></i>
+                                Eliminar mi cuenta
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+</body>
+</html>

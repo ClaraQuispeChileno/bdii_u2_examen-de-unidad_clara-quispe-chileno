@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acceder — Nexus</title>
+    <link rel="stylesheet" href="./css/index.css">
+    <link rel="stylesheet" href="./css/auth.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script type="module" src="./js/auth.js"></script>
+</head>
+<body class="auth-page">
+
+    <div class="auth__wrapper">
+        <div class="auth__brand">
+            <a href="index.html" class="auth__logo">Nexus</a>
+            <p class="auth__tagline">Tu puerta al futuro digital</p>
+        </div>
+
+        <div class="auth__card glass-card">
+            <!-- Tabs -->
+            <div class="auth__tabs">
+                <button class="auth__tab is-active" data-tab="login">Iniciar sesion</button>
+                <button class="auth__tab" data-tab="register">Crear cuenta</button>
+            </div>
+
+            <!-- Login Form -->
+            <form class="auth__form is-visible" id="loginForm" novalidate>
+                <div class="form__group">
+                    <label for="loginEmail" class="form__label">Correo electronico</label>
+                    <input type="email" id="loginEmail" name="email" class="form__input" placeholder="tu@email.com" required>
+                    <span class="form__error">Ingresa un correo valido</span>
+                </div>
+
+                <div class="form__group">
+                    <label for="loginPassword" class="form__label">Contrasena</label>
+                    <div class="form__input-wrapper">
+                        <input type="password" id="loginPassword" name="password" class="form__input" placeholder="••••••••" required minlength="6">
+                        <button type="button" class="auth__toggle-pass" data-target="loginPassword" aria-label="Mostrar contrasena"></button>
+                    </div>
+                    <span class="form__error">Minimo 6 caracteres</span>
+                </div>
+
+                <button type="submit" class="btn btn--primary btn--block btn--lg" id="loginBtn">
+                    <span id="loginText">Iniciar sesion</span>
+                    <i data-lucide="log-in" class="btn__icon"></i>
+                </button>
+
+                <div class="form__success" id="loginSuccess">
+                    <i data-lucide="check-circle"></i>
+                    <span>¡Bienvenido de vuelta! Redirigiendo...</span>
+                </div>
+            </form>
+
+            <!-- Register Form -->
+            <form class="auth__form" id="registerForm" novalidate>
+                <div class="form__group">
+                    <label for="regName" class="form__label">Nombre completo</label>
+                    <input type="text" id="regName" name="name" class="form__input" placeholder="Juan Perez" required>
+                    <span class="form__error">Ingresa tu nombre</span>
+                </div>
+
+                <div class="form__group">
+                    <label for="regEmail" class="form__label">Correo electronico</label>
+                    <input type="email" id="regEmail" name="email" class="form__input" placeholder="tu@email.com" required>
+                    <span class="form__error">Ingresa un correo valido</span>
+                </div>
+
+                <div class="form__group">
+                    <label for="regPassword" class="form__label">Contrasena</label>
+                    <div class="form__input-wrapper">
+                        <input type="password" id="regPassword" name="password" class="form__input" placeholder="••••••••" required minlength="6">
+                        <button type="button" class="auth__toggle-pass" data-target="regPassword" aria-label="Mostrar contrasena"></button>
+                    </div>
+                    <span class="form__error">Minimo 6 caracteres</span>
+                </div>
+
+                <div class="form__group">
+                    <label class="form__checkbox-label">
+                        <input type="checkbox" id="regTerms" required>
+                        <span class="form__checkbox"></span>
+                        Acepto los <a href="#">terminos y condiciones</a> y la <a href="#">politica de privacidad</a>
+                    </label>
+                    <span class="form__error">Debes aceptar los terminos</span>
+                </div>
+
+                <button type="submit" class="btn btn--primary btn--block btn--lg" id="registerBtn">
+                    <span id="registerText">Crear cuenta</span>
+                    <i data-lucide="user-plus" class="btn__icon"></i>
+                </button>
+
+                <div class="form__success" id="registerSuccess">
+                    <i data-lucide="check-circle"></i>
+                    <span>¡Cuenta creada! Ahora puedes iniciar sesión.</span>
+                </div>
+            </form>
+
+            <!-- Error global -->
+            <div class="auth__error" id="authError">
+                <i data-lucide="alert-circle"></i>
+                <span id="authErrorText">Ocurrio un error</span>
+            </div>
+        </div>
+
+        <a href="index.html" class="auth__back">
+            <i data-lucide="arrow-left"></i>
+            Volver al inicio
+        </a>
+    </div>
+
+    <div class="auth__shape"></div>
+
+</body>
+</html>
