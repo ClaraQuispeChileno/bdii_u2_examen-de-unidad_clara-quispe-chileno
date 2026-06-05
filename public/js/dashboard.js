@@ -104,7 +104,7 @@ function renderUserData() {
     const initials = getInitials(name);
 
     // Sidebar
-    document.querySelector('.sidebar__logo').textContent = 'Nexus';
+    document.querySelector('.sidebar__logo').textContent = 'ExaNet';
 
     // Topbar
     const topbarName = document.getElementById('topbarUserName');
@@ -217,7 +217,7 @@ function initLogout() {
         if (btn) {
             btn.addEventListener('click', async () => {
                 await supabase.auth.signOut();
-                localStorage.removeItem('nexus_session');
+                localStorage.removeItem('exanet_session');
                 window.location.href = 'index.html';
             });
         }
@@ -358,7 +358,7 @@ function initDeleteAccount() {
 
             // Cerrar sesion
             await supabase.auth.signOut();
-            localStorage.removeItem('nexus_session');
+            localStorage.removeItem('exanet_session');
             alert('Cuenta eliminada correctamente.');
             window.location.href = 'index.html';
 

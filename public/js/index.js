@@ -28,68 +28,68 @@ const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
 
 const defaultContent = {
     hero: {
-        badge: 'Nueva plataforma 2026',
-        title: 'Transforma tu vision en realidad digital',
-        subtitle: 'Disenamos experiencias web modernas, rapidas y escalables. Conectamos tu marca con el mundo a traves de tecnologia de vanguardia.'
+        badge: 'Exámenes en línea disponibles',
+        title: 'Gestiona tus evaluaciones en línea con seguridad',
+        subtitle: 'Plataforma diseñada para crear, administrar y supervisar exámenes en línea con monitoreo en tiempo real, accesible desde cualquier dispositivo.'
     },
     features: [
         {
             id: 1,
-            icon: 'rocket',
-            title: 'Despliegue Rapido',
-            description: 'Lanza tu proyecto en tiempo record con nuestra infraestructura optimizada y pipelines de CI/CD automatizados.'
+            icon: 'clipboard',
+            title: 'Exámenes en vivo',
+            description: 'Crea y programa evaluaciones en línea con preguntas de opción múltiple, respuestas abiertas y tiempos controlados.'
         },
         {
             id: 2,
             icon: 'shield',
-            title: 'Seguridad Total',
-            description: 'Proteccion de datos de nivel empresarial con encriptacion, autenticacion segura y cumplimiento normativo.'
+            title: 'Monitoreo anti-fraude',
+            description: 'Supervisa el desempeño de los participantes con controles de integridad y detección de actividades sospechosas.'
         },
         {
             id: 3,
             icon: 'bar-chart-3',
-            title: 'Analytics Avanzado',
-            description: 'Mide el impacto de tu negocio con dashboards en tiempo real y reportes personalizados de conversion.'
+            title: 'Reportes instantáneos',
+            description: 'Obtén resultados automáticos y métricas detalladas de desempeño para cada estudiante y grupo.'
         },
         {
             id: 4,
             icon: 'smartphone',
-            title: '100% Responsive',
-            description: 'Experiencia perfecta en cualquier dispositivo. Desde moviles hasta pantallas 4K, siempre se ve impecable.'
+            title: 'Acceso móvil',
+            description: 'Permite que los alumnos rindan sus exámenes desde cualquier dispositivo con una experiencia segura y fluida.'
         },
         {
             id: 5,
             icon: 'globe',
-            title: 'Multi-region',
-            description: 'Presencia global con CDNs distribuidos que garantizan latencia minima para tus usuarios en cualquier pais.'
+            title: 'Disponibilidad global',
+            description: 'Soporta evaluaciones simultáneas en diferentes zonas geográficas sin interrupciones.'
         },
         {
             id: 6,
             icon: 'users',
-            title: 'Colaboracion Real',
-            description: 'Equipos trabajando en sincronia con herramientas de edicion colaborativa y comentarios en tiempo real.'
+            title: 'Soporte académico',
+            description: 'Acompañamiento y asistencia durante los periodos de evaluación para docentes y administradores.'
         }
     ],
     testimonials: [
         {
             id: 1,
-            name: 'Maria Gonzalez',
-            role: 'CEO, TechFlow',
-            quote: 'El equipo supero todas nuestras expectativas. En solo 3 semanas tuvimos una plataforma robusta que aumento nuestras conversiones en un 40%.',
+            name: 'María González',
+            role: 'Coordinadora Académica, Universidad Central',
+            quote: 'Gracias a esta plataforma, realizamos nuestros exámenes en línea con mayor control y resultados inmediatos.',
             initials: 'MG'
         },
         {
             id: 2,
-            name: 'Carlos Mendez',
-            role: 'Director de Marketing, Vento',
-            quote: 'La atencion al detalle y la capacidad de escuchar nuestras necesidades hicieron la diferencia. Un verdadero socio estrategico.',
+            name: 'Carlos Méndez',
+            role: 'Jefe de Evaluación, Instituto Avanza',
+            quote: 'El monitoreo en tiempo real y la seguridad nos dieron confianza para aplicar exámenes a gran escala.',
             initials: 'CM'
         },
         {
             id: 3,
-            name: 'Ana Lucia Torres',
-            role: 'Founder, EcoStart',
-            quote: 'Finalmente encontramos un equipo que entiende que el diseno no es solo estetica, sino solucion de problemas. Excelente trabajo.',
+            name: 'Ana Lucía Torres',
+            role: 'Docente, Colegio Horizonte',
+            quote: 'La plataforma simplificó la administración de pruebas y mejoró la experiencia de nuestros estudiantes.',
             initials: 'AT'
         }
     ]

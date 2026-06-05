@@ -116,7 +116,7 @@ function initLogin() {
                 if (error) throw error;
 
                 // Guardar datos locales de sesion
-                localStorage.setItem('nexus_session', JSON.stringify(data.session));
+                localStorage.setItem('exanet_session', JSON.stringify(data.session));
                 
                 success.classList.add('is-visible');
                 setTimeout(() => {
